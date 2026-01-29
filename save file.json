@@ -1,0 +1,38 @@
+{
+  "profile1": {
+    "coins": 362,
+    "wave_number": 3,
+    "player_max_health": 188,
+    "player_max_mana": 188,
+    "player_health": 188,
+    "player_mana": 188,
+    "front_towers_unlocked": 3,
+    "castle_towers_unlocked": 1,
+    "heroes_unlocked": 2,
+    "shooters_unlocked": 2
+  },
+  "profile2": {
+    "coins": 362,
+    "wave_number": 3,
+    "player_max_health": 188,
+    "player_max_mana": 188,
+    "player_health": 188,
+    "player_mana": 188,
+    "front_towers_unlocked": 3,
+    "castle_towers_unlocked": 1,
+    "heroes_unlocked": 2,
+    "shooters_unlocked": 2
+  },
+  "profile3": {
+    "coins": 500,
+    "wave_number": 1,
+    "player_max_health": 100,
+    "player_max_mana": 100,
+    "player_health": 100,
+    "player_mana": 100,
+    "front_towers_unlocked": 0,
+    "castle_towers_unlocked": 0,
+    "heroes_unlocked": 0,
+    "shooters_unlocked": 0
+  }
+}
